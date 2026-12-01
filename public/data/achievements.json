@@ -1043,9 +1043,9 @@
     "category": "Research/Web",
     "icon": "quote",
     "secret": false,
-    "unlocked": false,
-    "tier": null,
-    "unlocked_at": null,
+    "unlocked": true,
+    "tier": "Copper",
+    "unlocked_at": 1796120383,
     "evidence": null,
     "tiers": [
       {
